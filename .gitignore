@@ -1,0 +1,59 @@
+# ================================
+# Entorno virtual de Python
+# ================================
+# No se sube porque contiene binarios y paquetes instalados localmente.
+.venv/
+venv/
+env/
+
+# ================================
+# Cache de Python
+# ================================
+# Archivos temporales generados por ejecucion/importacion.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py,cover
+
+# ================================
+# Metadatos de Jupyter
+# ================================
+# Checkpoints automaticos del notebook.
+.ipynb_checkpoints/
+
+# ================================
+# Archivos de sistema/editor
+# ================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ================================
+# Logs y temporales
+# ================================
+*.log
+*.tmp
+*.temp
+
+# ================================
+# Build / distribucion Python
+# ================================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ================================
+# Drivers y binarios locales
+# ================================
+# Si usas webdriver-manager, no necesitas subir chromedriver manual.
+chromedriver
+chromedriver*
+
+# ================================
+# Variables de entorno y secretos
+# ================================
+.env
+.env.*
